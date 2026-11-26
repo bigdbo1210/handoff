@@ -1,7 +1,7 @@
 """
 Roster + baton-chain verification for the Handoff demo.
 
-Covers the full demo account roster (all eight team members can sign in,
+Covers the full demo account roster (all nine team members can sign in,
 appear in the transfer dropdown, and carry the correct identity/role) and
 the requested transfer chain on the JOHNSON stroke case:
 
@@ -34,6 +34,7 @@ ROSTER = [
     ("6", "jlee", "Jordan Lee", "Care Coordinator"),
     ("7", "tbrooks", "Taylor Brooks", "Case Manager"),
     ("8", "epriddy", "Erin Priddy", "Registered Nurse (RN)"),
+    ("9", "vbrown", "Valenchia Brown", "Nurse Practitioner (NP)"),
 ]
 CASE = "A44219"  # JOHNSON, M — MRI Stroke Protocol, owned by Nina Johnson
 
@@ -105,7 +106,7 @@ def main():
         check(f"{username} signs in with handoff123", resp.status_code == 302)
         client.get("/logout")
 
-    print("== Login page lists all eight demo accounts ==")
+    print("== Login page lists all nine demo accounts ==")
     anon = handoff_app.app.test_client()
     page = anon.get("/login").get_data(as_text=True)
     for _, username, _, _ in ROSTER:
@@ -116,7 +117,7 @@ def main():
     card = card_for(client)
     values = dropdown_values(card)
     expected = sorted(uid for uid, *_ in ROSTER if uid != "3")
-    check("dropdown offers all 7 other team members", sorted(values) == expected)
+    check("dropdown offers all 8 other team members", sorted(values) == expected)
 
     print("== Baton chain: Nina -> Alex -> Thompson -> Carter ==")
     chain = [("njohnson", "3", "5"), ("amorgan", "5", "4"),
