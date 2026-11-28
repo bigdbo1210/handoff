@@ -30,7 +30,6 @@ All demo accounts share the password **handoff123**.
 | dwilliams   | Dr. Williams    | Resident Physician       |
 | njohnson    | Nina Johnson    | Nurse Practitioner (NP)  |
 | epriddy     | Erin Priddy     | Registered Nurse (RN)    |
-| vbrown      | Valenchia Brown | Nurse Practitioner (NP)  |
 | nthompson   | Nurse Thompson  | Charge Nurse             |
 | amorgan     | Alex Morgan     | Unit Clerk               |
 | jlee        | Jordan Lee      | Care Coordinator         |

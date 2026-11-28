@@ -34,7 +34,6 @@ ROSTER = [
     ("6", "jlee", "Jordan Lee", "Care Coordinator"),
     ("7", "tbrooks", "Taylor Brooks", "Case Manager"),
     ("8", "epriddy", "Erin Priddy", "Registered Nurse (RN)"),
-    ("9", "vbrown", "Valenchia Brown", "Nurse Practitioner (NP)"),
 ]
 CASE = "A44219"  # JOHNSON, M — MRI Stroke Protocol, owned by Nina Johnson
 
